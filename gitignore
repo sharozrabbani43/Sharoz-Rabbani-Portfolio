@@ -1,0 +1,19 @@
+# Vercel
+.vercel
+
+# Secrets, never upload these
+.env
+.env.*
+
+# Dependencies and logs
+node_modules/
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
